@@ -1,8 +1,8 @@
 class Hanyeong < Formula
   desc "Korean/English input switch for macOS that fires on key press"
   homepage "https://github.com/taeyun16/hanyeong"
-  url "https://github.com/taeyun16/hanyeong/archive/refs/tags/v0.1.3.tar.gz"
-  sha256 "3dd3fd4e60fbee91f19ae2b960566ae0eefc3c9235d84c7976def9cc6a3267dc"
+  url "https://github.com/taeyun16/hanyeong/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "0dfb15e004ff954321c28e4cf4eaabc547b191284579f68cb8d46adf90c817c4"
   license "Apache-2.0"
   head "https://github.com/taeyun16/hanyeong.git", branch: "main"
 
@@ -17,10 +17,13 @@ class Hanyeong < Formula
     <<~EOS
       한영 키를 켜려면 한 번 실행하세요:
         hanyeong install
-      ~/Applications/hanyeong.app 을 만들고 로그인할 때 켜지도록 등록합니다.
-      처음에는 손쉬운 사용 목록에서 hanyeong 을 켜야 합니다.
+      /Applications/hanyeong.app을 만들고
+      로그인할 때 켜지도록 등록합니다.
+      /Applications에 쓸 권한이 필요합니다.
+      시스템 설정 → 개인정보 보호 및 보안 → 기기 제어 및 데이터 접근
+      (일부 버전은 손쉬운 사용)에서 hanyeong을 켜 주세요.
 
-      brew upgrade 뒤에는 hanyeong install 을 다시 실행하세요.
+      brew upgrade 뒤에는 기존 옵션과 함께 hanyeong install 을 다시 실행하세요.
       brew uninstall 전에는 hanyeong uninstall 을 먼저 실행하세요.
     EOS
   end
